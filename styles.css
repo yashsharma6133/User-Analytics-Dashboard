@@ -1,0 +1,114 @@
+body{
+font-family:Arial, Helvetica, sans-serif;
+background:#f4f6f8;
+margin:0;
+padding:20px;
+}
+
+.wrapper{
+max-width:1100px;
+margin:auto;
+}
+
+h1{
+margin-bottom:10px;
+}
+
+.navBtn{
+display:inline-block;
+margin-bottom:20px;
+padding:8px 14px;
+background:#2d89ef;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+.statCard{
+background:white;
+padding:20px;
+width:250px;
+border-radius:8px;
+box-shadow:0 3px 8px rgba(0,0,0,0.1);
+margin-bottom:30px;
+}
+
+.statCard p{
+font-size:26px;
+font-weight:bold;
+}
+
+.chartSection{
+display:flex;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.chartBox{
+background:white;
+padding:20px;
+border-radius:8px;
+box-shadow:0 3px 8px rgba(0,0,0,0.1);
+width:450px;
+}
+
+ul{
+background:white;
+padding:20px;
+border-radius:6px;
+list-style:none;
+}
+
+ul li{
+padding:8px 0;
+border-bottom:1px solid #eee;
+}
+
+.controls{
+margin:20px 0;
+display:flex;
+gap:15px;
+}
+
+input,select{
+padding:8px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+}
+
+th,td{
+padding:12px;
+border-bottom:1px solid #eee;
+text-align:left;
+}
+
+th{
+background:#fafafa;
+}
+
+tr:hover{
+background:#f1f7ff;
+cursor:pointer;
+}
+
+#pageButtons{
+margin-top:20px;
+}
+
+#pageButtons button{
+padding:6px 12px;
+margin-right:6px;
+background:#2d89ef;
+border:none;
+color:white;
+cursor:pointer;
+border-radius:4px;
+}
+
+#pageButtons button.active{
+background:#1b4f9c;
+}

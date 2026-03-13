@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>User Analytics Dashboard</title>
+<link rel="stylesheet" href="css/styles.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="wrapper">
+<h1>User Analytics Dashboard</h1>
+<a class="navBtn" href="users.html">View All Users</a>
+
+<div class="statCard">
+<h3>Total Registered Users</h3>
+<p id="userCount">Loading...</p>
+</div>
+
+<div class="chartSection">
+<div class="chartBox">
+<h3>Daily User Registrations</h3>
+<canvas id="signupChart"></canvas>
+</div>
+
+<div class="chartBox">
+<h3>Avatar Usage</h3>
+<canvas id="avatarChart"></canvas>
+</div>
+</div>
+
+<h3>Latest Joined Users</h3>
+<ul id="recentList"></ul>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
